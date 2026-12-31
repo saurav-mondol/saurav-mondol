@@ -1,80 +1,35 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0077B5,100:00C2CB&height=170&section=header&text=Saurav%20Mondol&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=SEO%20Specialist%20transitioning%20into%20Full-Stack%20Development&descAlignY=62&descSize=15" />
+  <img alt="Saurav Mondol, AI SEO and GEO Specialist" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C0C7C,100:6963C5&height=170&section=header&text=Saurav%20Mondol&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=I%20help%20businesses%20get%20more%20leads%20from%20search&descAlignY=62&descSize=16" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Based%20in-Bangladesh-0077B5?style=flat-square&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20Web-00C2CB?style=flat-square&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=flat-square&labelColor=0D1117" />
-  <img src="https://komarev.com/ghpvc/?username=saurav-mondol&label=Profile%20Views&color=00C2CB&style=flat-square&labelColor=0D1117" />
-</p>
+# Saurav Mondol
+**AI SEO & GEO Specialist**
 
-<br>
+![Based in Bangladesh](https://img.shields.io/badge/Based_in-Khulna,_Bangladesh-6963C5?style=flat-square)
+![Focus: AI SEO](https://img.shields.io/badge/Focus-AI_SEO-2C0C7C?style=flat-square)
+![Status: available for projects](https://img.shields.io/badge/Status-Available_for_projects-F5B83D?style=flat-square)
 
-## 👋 About Me
+I help local service businesses get found on Google, Google Maps and AI search like ChatGPT and Gemini.
 
-I'm a SEO Specialist with hands-on experience ranking websites and driving organic traffic. I'm now expanding into full-stack web development to build the products I've spent years optimizing, combining technical SEO insight with real engineering skills.
+## What I do
+- Local SEO and Google Business Profile
+- Technical SEO audits, site speed and indexing
+- Schema markup (JSON-LD)
+- GEO and AEO for AI search
 
-- **Now:** Improving search visibility and on-page performance for clients
-- **Building toward:** Full-stack development with the MERN stack
-- **Open to:** Freelance projects, remote roles, and collaboration
+## Results
+A local paving company in the US: 75.3K Google impressions, 420 clicks and 1.2K ranking keywords. [Read the case study](https://sauravmondol.com/case-studies/)
 
+## Free SEO resources
+- [Local SEO schema templates](https://github.com/saurav-mondol/local-seo-schema-templates)
+- [Local SEO audit checklist](https://github.com/saurav-mondol/local-seo-audit-checklist)
 
-<br>
+## Tools
+Google Search Console, GA4, Ahrefs, Semrush, Screaming Frog, WordPress, Rank Math, HTML, CSS, JavaScript
 
-## 🛠️ Tech Stack
+## Contact
+- Website: https://sauravmondol.com
+- LinkedIn: https://www.linkedin.com/in/sauravmondol/
+- Email: sauravmondolhere@gmail.com
 
-#### Frontend
-<table>
-  <tr>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" /><br><sub><b>HTML</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" /><br><sub><b>CSS</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" /><br><sub><b>JavaScript</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" /><br><sub><b>Tailwind</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" /><br><sub><b>React</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=vite&theme=dark" width="48" /><br><sub><b>Vite</b></sub></td>
-  </tr>
-</table>
-
-#### Backend & Tools
-<table>
-  <tr>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" /><br><sub><b>Node.js</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="48" /><br><sub><b>Express</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="48" /><br><sub><b>MongoDB</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" /><br><sub><b>Git</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" /><br><sub><b>GitHub</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" /><br><sub><b>VS Code</b></sub></td>
-  </tr>
-</table>
-
-<br>
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=saurav-mondol&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=00C2CB&icon_color=0077B5&text_color=C9D1D9&cache_seconds=86400" />
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=saurav-mondol&layout=compact&hide_border=true&bg_color=0D1117&title_color=00C2CB&text_color=C9D1D9&cache_seconds=86400" />
-</p>
-
-<br>
-
-## 🎯 What I'm Working On
-
-- Strengthening my JavaScript and React fundamentals through hands-on projects
-- Learning backend development with Node.js, Express, and MongoDB
-- Applying SEO knowledge to build fast, search-friendly web applications
-
-<br>
-
-## 🌐 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sauravmondol/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" /></a>
-  <a href="https://x.com/SauravMondol_"><img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=0D1117" /></a>
-  <a href="mailto:sauravmondolhere@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" /></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2CB,50:0077B5,100:0D1117&height=90&section=footer" />
-</p>
+**Want a free website check?** Email me the word AUDIT with your website link.
